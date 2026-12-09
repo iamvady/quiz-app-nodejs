@@ -9,7 +9,7 @@
 1. Clone the repo
 
 ```
-   git clone https://github.com/LeDuy0806/quiz-app-nodejs.git
+   git clone https://github.com/iamvady/quiz-app-nodejs.git
 ```
 
 2. Install packages
